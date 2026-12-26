@@ -1,0 +1,12 @@
+﻿CÂMERA (Contexto):
+O canal Refúgio no Deserto tem uma Coletânea 3 de Salmos Cantados (2h16) pronta. Público: 73% +55 anos, 61% mulheres, 32% em TV. Tráfego: 81% por sugestões. Problema histórico: thumbnails ilegíveis em TV.
+
+ALVO (A Pedida):
+1. Analise as 5 thumbnails de maior sucesso do nicho 'Salmos para Dormir'.
+2. Identifique os 3 elementos visuais recorrentes.
+3. Gere 3 opções de thumbnail (1920x1080) para a Coletânea 3.
+4. Regra: Máximo 4 palavras. Legibilidade a 2 metros.
+
+MIRA (Critério de Entrega):
+- Entregue 3 PNGs em C:\Refugio\Ops\reports\thumbnails.
+- Para cada uma: Prompt usado, Lógica de Clique e Nota de Legibilidade (0-10).

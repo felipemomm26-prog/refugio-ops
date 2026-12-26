@@ -1,0 +1,13 @@
+﻿CÂMERA (Contexto):
+O alinhador forçado (D:\Refugio-Alinhamento\alinhar_forcado.py) foi validado com sucesso no teste de 2 faixas da Coletânea 3. O usuário aprovou visualmente a sincronização (nota 10).
+
+ALVO (A Pedida):
+Execute o portão de qualidade no vídeo COMPLETO da Coletânea 3 (36 faixas, 2h16).
+1. Localize o arquivo do vídeo completo da Coletânea 3.
+2. Execute o portao_legenda.py com tolerância de 300ms.
+
+MIRA (Critério de Entrega):
+- Gere RELATORIO_PORTAO_COLETANEA3.md na pasta C:\Refugio\Ops\reports.
+- Tabela: [Faixa | Duração | Status | Desvio Máx | Timestamp Erro].
+- Se aprovado: entregue o caminho do SRT final.
+- Se reprovado: liste os 3 piores timestamps para correção pontual.

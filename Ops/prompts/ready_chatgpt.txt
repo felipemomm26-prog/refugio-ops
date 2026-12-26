@@ -1,0 +1,61 @@
+﻿# PROJETO: REFÚGIO NO DESERTO (Operação DeepShield)
+## Data de Atualização: 23/12/2026
+## Status: FASE DE VALIDAÇÃO TÉCNICA (Pré-Escala)
+
+### 1. OBJETIVO ESTRATÉGICO
+Construir uma operação de produção audiovisual automatizada com foco em "Salmos Cantados para Dormir" e "Louvores Autorais". O nicho de "Hinos Tradicionais" está SUSPESO até a resolução do bloqueio de letras no Suno.
+
+### 2. ESTADO TÉCNICO CONSOLIDADO
+- **Sincronização (SOLUÇÃO APROVADA):** Alinhamento forçado local (`D:\Refugio-Alinhamento\alinhar_forcado.py`).
+  - *Métrica:* Erro mediano de 0,06s.
+  - *Cobertura:* 93% das linhas < 1s de desvio.
+  - *Portão de Qualidade:* Auditoria de MP4 (`portao_legenda.py`) é obrigatória antes de qualquer upload.
+- **Dados de Mercado (SUNO):** 165 gravações candidatas recuperadas.
+  - *Métrica Experimental:* 99,2% < 1s usando timestamps nativos do Suno (após corte de introdução).
+  - *Status:* Método em memória (ChatGPT), requer persistência em `.py` para produção.
+- **Hardware:** Windows 11, Ryzen 5650G, GTX 1060 6GB, Python 3.14 (isolado em venv para WhisperX).
+
+### 3. EVIDÊNCIAS CRÍTICAS (O QUE OS DADOS PROVAM)
+1. **O Público:** 73% do público dos longos tem +55 anos (61% mulheres). O consumo ocorre majoritariamente em TV (32%) e via Sugestões (81% do tempo).
+2. **O Formato Vencedor:** "Salmos Cantados para Dormir" possui a maior mediana de horas por impressão (22,1 h/mil).
+3. **O Gargalo do Suno:** O modelo v6.1 recusa letras de domínio público (ex: Chuvas de Bênçãos) sem consumir créditos, o que inviabiliza a linha de hinos tradicionais no momento.
+4. **A Coletânea 3:** 36 faixas, 2h16, já paga, nunca publicada. Teste de 2 faixas teve 0 erros de legenda. Aguardando portão final e aprovação de envio.
+
+### 4. DECISÕES TOMADAS (NÃO REABRIR SEM EVIDÊNCIA)
+- **Sincronização:** Abandonar Whisper puro para timing. Usar Alinhamento Forçado ou Suno Native.
+- **Hinos:** Suspender produção de hinos tradicionais até o Suno aceitar letras de domínio público ou encontrarmos um fluxo de "Cover" viável.
+- **Ferramentas:** Manter Kling (US$ 32) apenas se a animação de "Feltro" for validada no ComfyUI local. Caso contrário, cancelar.
+- **Orquestração:** Não adotar Prefect até que o pipeline de montagem esteja 100% automatizado no FFmpeg.
+
+### 5. PRÓXIMOS 3 PASSOS (ORDENADOS POR IMPACTO)
+1. **O Piloto de 60s (Urgente):** Renderizar e validar o trecho de "Meu Coração Baixou a Voz" (ID: b1e6fe7a) usando as marcações do Suno corrigidas pelo corte. 
+   - *Critério:* 95% das entradas < 300ms.
+2. **O Portão da Coletânea 3:** Rodar o `portao_legenda.py` no vídeo completo da Coletânea 3 (36 faixas). 
+   - *Ação:* Se aprovado, preparar metadados para publicação.
+3. **A Persistência do Algoritmo Suno:** Transformar o algoritmo experimental do ChatGPT em um script `.py` persistente no repositório GitHub.
+
+### 6. REGRAS PARA AS IAs (CLAUDE & CHATGPT)
+- **Claude:** Foco em arquitetura, refatoração de scripts e manutenção do `CONTEXT.md`.
+- **ChatGPT:** Foco em análise de assets (thumbnails/vídeos), geração de imagens e recuperação de dados do Suno.
+- **Proibido:** Sugerir novas ferramentas sem antes auditar as 10 já listadas.
+- **Obrigatório:** Toda resposta deve conter o "Próximo Passo de 30 Minutos".
+
+### 7. ARQUIVOS-CHAVE
+- `D:\Refugio-Alinhamento\alinhar_forcado.py` (O Motor de Sincronia)
+- `Ambiente\portao_legenda.py` (O Guardião de Qualidade)
+- `central.sqlite3` (A Memória da Operação)
+- `AGENTS.md` (As Regras de Engajamento)
+
+--- MISSÃO ESPECÍFICA ---
+CÂMERA (Contexto):
+O canal Refúgio no Deserto tem uma Coletânea 3 de Salmos Cantados (2h16) pronta. Público: 73% +55 anos, 61% mulheres, 32% em TV. Tráfego: 81% por sugestões. Problema histórico: thumbnails ilegíveis em TV.
+
+ALVO (A Pedida):
+1. Analise as 5 thumbnails de maior sucesso do nicho 'Salmos para Dormir'.
+2. Identifique os 3 elementos visuais recorrentes.
+3. Gere 3 opções de thumbnail (1920x1080) para a Coletânea 3.
+4. Regra: Máximo 4 palavras. Legibilidade a 2 metros.
+
+MIRA (Critério de Entrega):
+- Entregue 3 PNGs em C:\Refugio\Ops\reports\thumbnails.
+- Para cada uma: Prompt usado, Lógica de Clique e Nota de Legibilidade (0-10).
