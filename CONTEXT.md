@@ -52,7 +52,14 @@ Total de 18 vídeos, focados na conversão do "Peer Group 10k-100k".
 | **Longo: Louvor Autoral (Suno)** | **1** | Manutenção da identidade sonora. |
 | **Longo: Hino Antigo (Remix Comfort)** | **1** | Teste de "Repackaging" de catálogos antigos com a nova mixagem. |
 
-- **Diretrizes de execução:** `Ops/docs/DIRECTIVES_PRODUCTION.md` (v2.0, 27/12/2026), com as 6 Regras de Ouro, o faseamento de recursos e as ressalvas de verificação.
+**Série 21 Noites: estado por noite (27/12/2026)**
+
+| Noite | Formato | Status | Onde está |
+| :--- | :--- | :--- | :--- |
+| **Noite 1: A Paz que Guarda a sua Casa** | Short cantado (31,7 s) | `AGENDADO_21H30` (27/12) | https://youtube.com/shorts/FkhZvOdkhTg · `Ops/reports/ROTEIRO_NOITE1_21.md` |
+| **Noite 2: O Descanso que Cura a Alma** | Short cantado | `EM_PRODUCAO` (roteiro escrito; nada gerado) | `Ops/reports/ROTEIRO_NOITE2_21.md` |
+
+- **Diretrizes de execução:** `Ops/docs/DIRECTIVES_PRODUCTION.md` (v2.2, 27/12/2026), com as 6 Regras de Ouro, o faseamento de recursos, a seção 7 (experimento cantado x falado) e as ressalvas de verificação.
 - **Plano anterior (os 3 passos da Coletânea 3):** encerrado. O vídeo está programado para 27/12 às 18:00 (ver seção 2).
 - **Gasto:** o plano não autoriza compras nem consumo de créditos; cada gasto depende do sim do Felipe.
 
